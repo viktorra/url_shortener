@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/skyeng/url_shortener/internal/usecase"
+	"github.com/viktorra/url_shortener/internal/usecase"
 )
 
 type mockShortenUC struct {

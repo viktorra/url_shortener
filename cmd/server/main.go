@@ -9,10 +9,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/skyeng/url_shortener/internal/adapter/handler"
-	"github.com/skyeng/url_shortener/internal/adapter/repository"
-	"github.com/skyeng/url_shortener/internal/infrastructure"
-	"github.com/skyeng/url_shortener/internal/usecase"
+	"github.com/viktorra/url_shortener/internal/adapter/handler"
+	"github.com/viktorra/url_shortener/internal/adapter/repository"
+	"github.com/viktorra/url_shortener/internal/infrastructure"
+	"github.com/viktorra/url_shortener/internal/usecase"
 )
 
 func main() {

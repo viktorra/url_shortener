@@ -5,8 +5,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/skyeng/url_shortener/internal/entity"
-	"github.com/skyeng/url_shortener/internal/usecase"
+	"github.com/viktorra/url_shortener/internal/entity"
+	"github.com/viktorra/url_shortener/internal/usecase"
 )
 
 func TestInMemoryURLRepository_SaveAndFind(t *testing.T) {

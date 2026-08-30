@@ -5,7 +5,7 @@ import (
 	"crypto/rand"
 	"time"
 
-	"github.com/skyeng/url_shortener/internal/entity"
+	"github.com/viktorra/url_shortener/internal/entity"
 )
 
 type ShortenUseCase struct {

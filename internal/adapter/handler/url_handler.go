@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/skyeng/url_shortener/internal/usecase"
+	"github.com/viktorra/url_shortener/internal/usecase"
 )
 
 type ShortenRequest = usecase.ShortenRequest

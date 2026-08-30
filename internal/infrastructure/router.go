@@ -3,7 +3,7 @@ package infrastructure
 import (
 	"net/http"
 
-	"github.com/skyeng/url_shortener/internal/adapter/handler"
+	"github.com/viktorra/url_shortener/internal/adapter/handler"
 )
 
 func NewRouter(urlHandler *handler.URLHandler) http.Handler {

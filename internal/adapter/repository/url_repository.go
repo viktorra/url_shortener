@@ -5,8 +5,8 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/skyeng/url_shortener/internal/entity"
-	"github.com/skyeng/url_shortener/internal/usecase"
+	"github.com/viktorra/url_shortener/internal/entity"
+	"github.com/viktorra/url_shortener/internal/usecase"
 )
 
 type InMemoryURLRepository struct {
